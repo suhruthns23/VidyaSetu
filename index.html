@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#182A46">
+    <meta name="description" content="VidyaSetu - Regional Language Interactive Learning Platform">
+    <title>VidyaSetu | Bridging Minds, Empowering All</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <a class="brand" href="#" onclick="goHome(); return false;">
+                <div class="brand-mark">V</div>
+                <div class="brand-copy">
+                    <span class="brand-name">VidyaSetu</span>
+                    <span class="brand-tagline">Bridging Minds, Empowering All</span>
+                </div>
+            </a>
+
+            <nav class="top-nav">
+                <a href="#" class="nav-link active" onclick="goHome(); return false;">Home</a>
+                <a href="#standards" class="nav-link" onclick="showStandards(); return false;">Explore Classes</a>
+            </nav>
+
+            <div class="topbar-right">
+                <span class="language-indicator">
+                    <span class="language-dot"></span>
+                    English <span class="language-divider">|</span> ಕನ್ನಡ
+                </span>
+            </div>
+        </header>
+
+        <main>
+            <!-- HOME PAGE -->
+            <section id="homePage" class="page active">
+                <section class="hero">
+                    <div class="hero-content">
+                        <div class="eyebrow">
+                            <span class="eyebrow-line"></span>
+                            LEARNING WITHOUT LIMITS
+                        </div>
+
+                        <h1>Bringing learning<br>closer to <span>every child.</span></h1>
+
+                        <p class="hero-description">
+                            Discover a more engaging way to learn through interactive
+                            lessons, visual explanations and regional-language support.
+                            Designed to support teachers and inspire students.
+                        </p>
+
+                        <div class="hero-actions">
+                            <button class="btn btn-primary" onclick="showStandards()">
+                                Explore Learning <span class="button-arrow">→</span>
+                            </button>
+                            <span class="hero-note">A smarter way to learn together.</span>
+                        </div>
+
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <strong>10</strong>
+                                <span>Standards</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat">
+                                <strong>02</strong>
+                                <span>Languages</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat">
+                                <strong>01</strong>
+                                <span>Learning platform</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual">
+                        <div class="visual-glow"></div>
+                        <div class="visual-orbit orbit-one"></div>
+                        <div class="visual-orbit orbit-two"></div>
+
+                        <div class="learning-card main-learning-card">
+                            <div class="card-topline">
+                                <span class="mini-label">LEARNING JOURNEY</span>
+                                <span class="card-sparkle">✦</span>
+                            </div>
+                            <div class="book-illustration">
+                                <div class="book-shadow"></div>
+                                <div class="book">
+                                    <div class="book-spine"></div>
+                                    <div class="book-symbol">Aa <span>ಅ</span></div>
+                                    <div class="book-lines">
+                                        <i></i><i></i><i></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3>Learn • ಕಲಿಯಿರಿ</h3>
+<p>Explore • ಅನ್ವೇಷಿಸಿ · Grow • ಬೆಳೆಯಿರಿ</p>
+                            <div class="progress-decoration">
+                                <span></span><span></span><span></span><span></span><span></span>
+                            </div>
+                        </div>
+
+                        <div class="floating-note note-top">
+                            <span class="note-icon">✦</span>
+                            <span>Interactive learning</span>
+                        </div>
+                        <div class="floating-note note-bottom">
+                            <span class="note-icon">ಕ</span>
+                            <span>English & Kannada</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="home-features">
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">THE VIDYASETU EXPERIENCE</span>
+                            <h2>Learning made meaningful.</h2>
+                        </div>
+                        <p>Bringing explanation, practice and participation into one classroom experience.</p>
+                    </div>
+
+                    <div class="feature-grid">
+                        <article class="feature-card">
+                            <div class="feature-icon icon-gold">▤</div>
+                            <h3>Visual Learning</h3>
+                            <p>Understand concepts through clear explanations and examples.</p>
+                        </article>
+                        <article class="feature-card">
+                            <div class="feature-icon icon-blue">◎</div>
+                            <h3>Learn by Doing</h3>
+                            <p>Explore concepts through activities, puzzles and practice.</p>
+                        </article>
+                        <article class="feature-card">
+                            <div class="feature-icon icon-sand">ಕ</div>
+                            <h3>Regional Support</h3>
+                            <p>Learn with English and Kannada language support.</p>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="home-cta">
+                    <div>
+                        <span class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</span>
+                        <h2>Ready to explore?</h2>
+                        <p>Choose your class and discover a new way to learn.</p>
+                    </div>
+                    <button class="btn btn-light" onclick="showStandards()">
+                        Choose Your Class <span class="button-arrow">→</span>
+                    </button>
+                </section>
+            </section>
+
+            <!-- STANDARD SELECTION -->
+            <section id="standardsPage" class="page">
+                <div class="page-heading">
+                    <div class="breadcrumb">
+                        <span class="breadcrumb-current">Home</span>
+                        <span>/</span>
+                        <span>Choose Class</span>
+                    </div>
+                    <span class="eyebrow">STEP 01 · YOUR LEARNING JOURNEY</span>
+                    <h1>Choose your <span>class.</span></h1>
+                    <p>Select your standard to explore the learning resources available on VidyaSetu.</p>
+                </div>
+
+                <div class="availability-note">
+                    <span class="availability-symbol">✦</span>
+                    <span>Currently available for demonstration: <strong>Classes 3, 6 and 8</strong></span>
+                </div>
+
+                <div id="standardsGrid" class="standards-grid"></div>
+
+                <div class="page-footer-note">
+                    <span class="footer-line"></span>
+                    <span>More learning experiences are on their way.</span>
+                    <span class="footer-line"></span>
+                </div>
+            </section>
+
+            <!-- SUBJECT SELECTION -->
+            <section id="subjectsPage" class="page">
+                <div class="page-heading">
+                    <div class="breadcrumb">
+                        <button onclick="showStandards()">Choose Class</button>
+                        <span>/</span>
+                        <span id="subjectBreadcrumb">Subjects</span>
+                    </div>
+                    <span class="eyebrow">STEP 02 · EXPLORE SUBJECTS</span>
+                    <h1>Choose a <span>subject.</span></h1>
+                    <p>Explore the subjects available for your selected class.</p>
+                </div>
+
+                <div class="selected-class-banner">
+                    <div class="selected-class-icon">V</div>
+                    <div>
+                        <span class="mini-label">YOUR SELECTED CLASS</span>
+                        <h2 id="selectedClassTitle">Class 3</h2>
+                    </div>
+                    <button class="text-button" onclick="showStandards()">Change class ↗</button>
+                </div>
+
+                <div id="subjectsGrid" class="subjects-grid"></div>
+
+                <div class="page-footer-note">
+                    <span class="footer-line"></span>
+                    <span>One step at a time. Keep learning.</span>
+                    <span class="footer-line"></span>
+                </div>
+            </section>
+
+<!-- CHAPTER SELECTION PAGE -->
+<section class="page" id="chaptersPage">
+    <div class="page-heading">
+        <span class="eyebrow">YOUR LEARNING JOURNEY</span>
+        <h1>Explore <span>Chapters</span></h1>
+        <p>Choose a chapter and start learning at your own pace.</p>
+    </div>
+
+    <div class="selected-class-banner">
+        <div class="selected-class-icon">📘</div>
+        <div>
+            <h2 id="chapterClassTitle">Class 3 Mathematics</h2>
+            <p id="chapterBookTitle">Mathematics Textbook cum Workbook</p>
+        </div>
+        <button class="text-button" onclick="showSubjects(selectedClass)">
+            ← Back to Subjects
+        </button>
+    </div>
+
+    <div class="availability-note">
+        <span class="availability-symbol">ℹ</span>
+        <span>Selected chapters are available for the demonstration. Other chapters will be added soon.</span>
+    </div>
+
+    <div id="chaptersGrid"></div>
+</section>
+<!-- ==========================================
+     TOPIC SELECTION PAGE
+========================================== -->
+
+<section class="page" id="topicsPage">
+
+    <div class="page-heading">
+        <span class="eyebrow">LEARNING JOURNEY</span>
+        <h1>Choose a <span>Topic</span></h1>
+        <p>Select a topic to begin your learning experience.</p>
+    </div>
+
+    <div class="selected-class-banner">
+        <div class="selected-class-icon">📖</div>
+
+        <div>
+            <h2 id="topicClassTitle">Class 3 Mathematics</h2>
+            <p id="topicChapterTitle">Shapes</p>
+        </div>
+
+        <button class="text-button" onclick="showChapters(selectedClass)">
+            ← Back to Chapters
+        </button>
+    </div>
+
+    <div class="availability-note">
+        <span class="availability-symbol">✦</span>
+        <span>Choose an available topic to explore its lessons and activities.</span>
+    </div>
+
+    <div id="topicsGrid"></div>
+
+</section>
+<!-- ==========================================
+     LEARNING MODULE PAGE
+========================================== -->
+
+<section class="page" id="lessonPage">
+
+    <div class="page-heading">
+        <span class="eyebrow">VIDYASETU CLASSROOM</span>
+        <h1>Let's <span>Learn!</span></h1>
+        <p>Understand the concept with simple explanations and examples.</p>
+    </div>
+
+    <div class="lesson-topbar">
+        <div>
+            <span class="lesson-breadcrumb">VIDYASETU / MATHEMATICS</span>
+            <h2 id="lessonTitle">Topic Name</h2>
+            <p id="lessonClass">Class 3 Mathematics</p>
+        </div>
+
+        <button class="text-button" onclick="backToTopics()">
+            ← Back to Topics
+        </button>
+    </div>
+
+    <div class="lesson-toolbar">
+
+        <div class="lesson-tabs">
+
+    <button class="lesson-tab active"
+            onclick="showLessonTab('learn', this)">
+        📘 Learn
+    </button>
+
+    <button class="lesson-tab"
+            onclick="showLessonTab('examples', this)">
+        ✏️ Worked Examples
+    </button>
+
+    <button class="lesson-tab"
+            onclick="showLessonTab('activities', this)">
+        🎮 Activities
+    </button>
+
+    <button class="lesson-tab"
+            onclick="showLessonTab('quiz', this)">
+        📝 Quiz & Assessment
+    </button>
+
+    <button class="lesson-tab"
+            onclick="showLessonTab('worksheet', this)">
+        📄 Worksheet
+    </button>
+
+</div>
+
+        <div class="language-switch">
+            <span>Language</span>
+            <button id="englishButton"
+                    class="language-button active"
+                    onclick="setLessonLanguage('en')">
+                English
+            </button>
+
+            <button id="kannadaButton"
+                    class="language-button"
+                    onclick="setLessonLanguage('kn')">
+                ಕನ್ನಡ
+            </button>
+        </div>
+
+    </div>
+
+    <div class="lesson-content" id="lessonContent">
+        <!-- Lesson content is loaded using JavaScript -->
+    </div>
+
+    <div class="lesson-bottom-navigation">
+        <button class="btn btn-secondary"
+                onclick="backToTopics()">
+            ← Back to Topics
+        </button>
+
+        <button class="btn btn-primary"
+        onclick="showLessonTab('activities')">
+    Activities →
+</button>
+    </div>
+
+</section>
+
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-brand">
+                <span class="footer-brand-mark">V</span>
+                <span>VidyaSetu</span>
+            </div>
+            <p>Bridging Minds, Empowering All.</p>
+            <span class="copyright">© 2026 VidyaSetu · Learning together, growing together.</span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
